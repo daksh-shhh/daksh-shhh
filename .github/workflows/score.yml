@@ -1,0 +1,41 @@
+name: Record a score
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-writes
+
+jobs:
+  score:
+    if: startsWith(github.event.issue.title, 'score:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      # The title is read from the event file inside the script, never placed in a shell line.
+      - run: node scripts/score.mjs
+        env:
+          REPLY_FILE: ${{ runner.temp }}/reply.txt
+      - name: Save the board
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/scores.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update the board"
+            git pull --rebase
+            git push
+          fi
+      - name: Reply and close
+        run: gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$(cat "$REPLY_FILE")"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPLY_FILE: ${{ runner.temp }}/reply.txt
