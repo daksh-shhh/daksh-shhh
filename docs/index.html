@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night shift</title>
+<meta name="description" content="A small game played on Daksh Sabarwal's GitHub contribution calendar. You are the cat. Green days are ammunition.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%230d1117' d='M0 0h8v8H0z'/%3E%3Cpath fill='%2339d353' d='M2 2h4v4H2z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:DM;src:url(departure.woff2) format("woff2")}
+@font-face{font-family:Unb;src:url(unbounded.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0d1117;--ink:#e2e2da;--dim:#8b949e;--line:#30363d;--green:#39d353}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;display:flex;flex-direction:column;min-height:100dvh;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 32px;padding:22px clamp(16px,3vw,40px) 16px}
+h1{font:800 clamp(28px,3.4vw,40px)/1 Unb,system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+header p{margin:8px 0 0;color:var(--dim);max-width:52ch}
+a{color:var(--ink);text-underline-offset:3px}
+dl{display:flex;gap:26px;margin:0;font-family:DM,ui-monospace,monospace}
+dl div{display:flex;flex-direction:column-reverse}
+dt{font-size:14px;line-height:1.2;color:var(--dim)}
+dd{margin:0;font-size:33px;line-height:1;font-variant-numeric:tabular-nums}
+#pocket{color:var(--green)}
+main{position:relative;flex:1;min-height:300px;overflow:hidden;touch-action:none;border-block:1px solid var(--line)}
+canvas{position:absolute;left:50%;top:0;transform:translateX(-50%);image-rendering:pixelated;display:block}
+#panel{position:absolute;left:50%;top:clamp(12px,9%,70px);transform:translateX(-50%);width:min(430px,calc(100% - 32px));padding:20px 22px;background:var(--bg);border:1px solid var(--line);text-align:center}
+#panel h2{font:800 24px/1.15 Unb,system-ui,sans-serif;margin:0 0 8px}
+#panel p{margin:0 0 14px;color:var(--dim)}
+#panel p b{color:var(--ink);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{font:16px/1 DM,ui-monospace,monospace;min-height:44px;padding:0 16px;display:inline-flex;align-items:center;background:none;border:1px solid var(--dim);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.main{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--ink)}.btn.main:hover{background:#fff}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+footer{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;padding:14px clamp(16px,3vw,40px) 18px;color:var(--dim);font-size:15px}
+kbd{font:14px DM,ui-monospace,monospace;color:var(--ink);border:1px solid var(--line);padding:1px 6px}
+.touch{display:none}
+@media (pointer:coarse){.touch{display:inline}.keys{display:none}}
+@media (max-width:620px){dl{gap:18px;width:100%;justify-content:space-between}dd{font-size:22px}header{padding-top:16px}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Night shift</h1>
+    <p>Bugs have moved into <a href="https://github.com/daksh-shhh">Daksh's contribution calendar</a>. Each green day holds that day's commits. One commit buys one pounce.</p>
+  </div>
+  <dl>
+    <div><dt>commits</dt><dd id="pocket">0</dd></div>
+    <div><dt>bugs</dt><dd id="bugs">0</dd></div>
+    <div><dt>lives</dt><dd id="lives">9</dd></div>
+    <div><dt>score</dt><dd id="score">0</dd></div>
+  </dl>
+</header>
+<main id="stage">
+  <canvas id="c" tabindex="0" aria-label="Game board: a year of contributions shown as windows in a building. Move the cat with the arrow keys and pounce with space."></canvas>
+  <section id="panel" aria-live="polite">
+    <h2 id="ph">You are the cat</h2>
+    <p id="pp">Collect a green day, then pounce. Lit windows keep bugs out. Clear them before they breed past 45.</p>
+    <div class="row"><button class="btn main" id="go">Start</button><a class="btn" id="share" target="_blank" rel="noopener" hidden>Put it on the profile</a></div>
+  </section>
+</main>
+<footer>
+  <span id="info"><span class="keys"><kbd>←</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>→</kbd> move, <kbd>space</kbd> pounce, <kbd>p</kbd> pause</span><span class="touch">Swipe to run, tap to pounce</span></span>
+  <span id="best"></span>
+</footer>
+<script type="module" src="game.js"></script>
+</body>
+</html>
