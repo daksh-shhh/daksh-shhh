@@ -38,7 +38,7 @@
 <circle cx="231" cy="43" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="239" cy="43" r="1.15" fill="#fff" opacity="0.36"/>
 <path class="k" style="animation-delay:-0.25s" transform="translate(247 43)" d="M0-5.5C.5-1.4 1.4-.5 5.5 0 1.4.5.5 1.4 0 5.5-.5 1.4-1.4.5-5.5 0-1.4-.5-.5-1.4 0-5.5z" fill="#fff"/>
-<circle cx="255" cy="43" r="2.69" fill="#fff" opacity="0.89"/>
+<circle cx="255" cy="43" r="2.87" fill="#fff" opacity="0.95"/>
 <circle cx="207" cy="51" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="215" cy="51" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="223" cy="51" r="1.15" fill="#fff" opacity="0.36"/>
@@ -261,11 +261,11 @@
 <circle cx="498" cy="489" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="506" cy="489" r="1.15" fill="#fff" opacity="0.36"/>
 <path class="k" style="animation-delay:-1.8099999999999996s" transform="translate(514 489)" d="M0-5.5C.5-1.4 1.4-.5 5.5 0 1.4.5.5 1.4 0 5.5-.5 1.4-1.4.5-5.5 0-1.4-.5-.5-1.4 0-5.5z" fill="#fff"/>
-<circle cx="522" cy="489" r="2.24" fill="#fff" opacity="0.72"/>
+<circle cx="522" cy="489" r="2.2" fill="#fff" opacity="0.71"/>
 <circle cx="530" cy="489" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="538" cy="489" r="1.15" fill="#fff" opacity="0.36"/>
-<circle cx="490" cy="497" r="1.15" fill="#fff" opacity="0.36"/>
-<circle cx="498" cy="497" r="2.32" fill="#fff" opacity="0.75"/>
+<circle cx="490" cy="497" r="2.07" fill="#fff" opacity="0.66"/>
+<circle cx="498" cy="497" r="2.28" fill="#fff" opacity="0.74"/>
 <circle cx="506" cy="497" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="514" cy="497" r="1.15" fill="#fff" opacity="0.36"/>
 <circle cx="522" cy="497" r="1.15" fill="#fff" opacity="0.36"/>
