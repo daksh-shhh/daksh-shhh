@@ -1,0 +1,12 @@
+{ "weeks": [
+  {"of": "2026-10-19", "bagel": 3, "termy": 0, "what": ["UX", "audit"]},
+  {"of": "2026-10-26", "bagel": 6, "termy": 1, "what": ["website,", "app UI"]},
+  {"of": "2026-11-02", "bagel": 0, "termy": 2, "what": ["Termy", "redesign"]},
+  {"of": "2026-11-09", "bagel": 0, "termy": 0, "what": []},
+  {"of": "2026-11-16", "bagel": 0, "termy": 0, "what": []},
+  {"of": "2026-11-23", "bagel": 0, "termy": 0, "what": []},
+  {"of": "2026-11-30", "bagel": 0, "termy": 3, "what": ["Termy", "polish"]},
+  {"of": "2026-12-07", "bagel": 3, "termy": 0, "what": ["new site", "and CRM"]},
+  {"of": "2026-12-14", "bagel": 9, "termy": 0, "what": ["full app", "redesign"]},
+  {"of": "2026-12-21", "bagel": 5, "termy": 0, "what": ["settings", "+ mobile"]}
+] }

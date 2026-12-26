@@ -1,0 +1,57 @@
+{
+  "year": 2026,
+  "months": {
+    "12": [
+      { "what": "SKITLY, TinyFish × GDG", "how": "1st runner-up", "days": [14] },
+      { "what": "Portfolio, version 2", "how": "live, with a dithered me", "days": [25] },
+      { "what": "Bagel at LockedIn", "how": "every page of the app redesigned" }
+    ],
+    "11": [
+      { "what": "Termy at LockedIn", "how": "IDE redesign and guided demo" }
+    ],
+    "10": [
+      { "what": "LockedIn", "how": "UI/UX design intern, to now" },
+      { "what": "Termy", "how": "member of technical staff, to now" },
+      { "what": "Megathon, IIIT Hyderabad", "how": "semi-finalist" }
+    ],
+    "9": [
+      { "what": "Smart India Hackathon", "how": "internal round winner" },
+      { "what": "VinHack 2026", "how": "2nd runner-up", "days": [18, 19] },
+      { "what": "Phantasm", "how": "wallet attribution engine" },
+      { "what": "E-Cell VIT", "how": "junior core, design, to now" }
+    ],
+    "8": [
+      { "what": "InnoHack 2.0", "how": "took part with Codingo", "days": [20, 21] }
+    ],
+    "7": [
+      { "what": "Second year begins", "how": "from lost to slightly less lost" }
+    ],
+    "6": [
+      { "what": "DecodeLabs", "how": "four AI projects published", "days": [2] }
+    ],
+    "5": [
+      { "what": "DecodeLabs", "how": "AI/ML intern, to June" },
+      { "what": "InAmigos Foundation", "how": "web development intern" },
+      { "what": "Vyron Energy", "how": "landing page", "days": [13] },
+      { "what": "First portfolio", "how": "HTML, CSS and JavaScript", "days": [8] }
+    ],
+    "4": [
+      { "what": "MessMate", "how": "skip the mess queue" }
+    ],
+    "3": [
+      { "what": "PLA VIT", "how": "finance and outreach, to August" }
+    ],
+    "2": [
+      { "what": "The comeback plan", "how": "step one: open the textbook" }
+    ],
+    "1": [
+      { "what": "First semester results", "how": "we don't talk about those" }
+    ]
+  },
+  "before": [
+    { "what": "VIT Vellore", "how": "B.Tech CSE, 2025 to 2029" },
+    { "what": "DevJams '25", "how": "Google Developer Group VIT" },
+    { "what": "FixItUp", "how": "bug help for developers" },
+    { "what": "Delhi Public School", "how": "Karnal, 2015 to 2025" }
+  ]
+}
